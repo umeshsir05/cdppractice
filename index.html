@@ -1,1 +1,87 @@
 
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+  <title>CDP MCQs • बाल विकास एवं शिक्षाशास्त्र</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <i class="fas fa-brain"></i>
+      <h1>CDP MCQs</h1>
+    </div>
+    <div class="header-controls">
+      <button class="practice-btn" id="random30Btn" title="30 रैंडम प्रश्नों का अभ्यास सेट बनाएँ">
+        <i class="fas fa-shuffle"></i> <span>30 रैंडम MCQs</span>
+      </button>
+      <button class="practice-btn secondary-btn" id="showAllBtn" style="display: none;" title="सभी प्रश्न देखें">
+        <i class="fas fa-list"></i> <span>सभी प्रश्न</span>
+      </button>
+      <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <div class="side-menu" id="sideMenu">
+    <div class="close-btn" id="closeMenuBtn">&times;</div>
+    <ul id="menuList">
+      <li data-section="top" class="active"><i class="fas fa-home"></i> मुख्य पृष्ठ</li>
+      <li data-section="q1-60"><i class="fas fa-chart-line"></i> विकास की अवधारणा (1-60)</li>
+      <li data-section="q61-100"><i class="fas fa-lightbulb"></i> पियाजे, अभिप्रेरणा (61-100)</li>
+      <li data-section="q101-130"><i class="fas fa-balance-scale"></i> कोहलबर्ग, स्किनर (101-130)</li>
+      <li data-section="q131-160"><i class="fas fa-users"></i> वायगोत्स्की, एरिक्सन (131-160)</li>
+      <li data-section="q161-195"><i class="fas fa-flask"></i> पावलॉव, थार्नडाइक (161-195)</li>
+      <li data-section="q196-230"><i class="fas fa-calculator"></i> बुद्धि, अभिप्रेरणा (196-230)</li>
+      <li data-section="q231-265"><i class="fas fa-child"></i> विकास, सृजनात्मकता (231-265)</li>
+      <li data-section="q266-305"><i class="fas fa-brain"></i> पियाजे, ब्लूम (266-305)</li>
+      <li data-section="q306-345"><i class="fas fa-graduation-cap"></i> विकास, स्मृति (306-345)</li>
+      <li data-section="q346-385"><i class="fas fa-book-open"></i> अवस्थाएँ, मूल्याँकन (346-385)</li>
+      <li data-section="answer-key"><i class="fas fa-key"></i> उत्तर कुंजी</li>
+    </ul>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <div class="container">
+    <div class="set-header" id="top">
+      <h2 id="setTitle">बाल विकास एवं शिक्षाशास्त्र — Practice Set</h2>
+      <p id="setSubtitle">कुल उपलब्ध प्रश्न • कठिनाई स्तर: Hard to Very Hard</p>
+      <span class="badge" id="setBadge">UPSC / CG PSC स्तर</span>
+    </div>
+
+    <div id="questionsContainer"></div>
+
+    <div class="answer-key-section" id="answer-key">
+      <h3><i class="fas fa-key"></i> उत्तर कुंजी (Quick Answer Key)</h3>
+      <div class="answer-grid" id="answerGrid"></div>
+    </div>
+  </div>
+
+  <!-- ===== FIXED BOTTOM NAVIGATION ===== -->
+  <div class="fixed-nav" id="fixedNav">
+    <div class="fixed-nav-inner">
+      <button class="nav-btn" id="prevBtn" disabled>
+        <i class="fas fa-chevron-left"></i> <span>पिछला</span>
+      </button>
+      <div class="jump-box">
+        <label for="jumpInput">प्रश्न:</label>
+        <input type="number" id="jumpInput" min="1" placeholder="1">
+        <button id="jumpBtn">जाएँ</button>
+        <span class="current-q-indicator" id="currentQIndicator">1 / 1</span>
+      </div>
+      <button class="nav-btn" id="nextBtn">
+        <span>अगला</span> <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
