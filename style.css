@@ -328,13 +328,43 @@ header {
   color: var(--accent);
 }
 
+.toggle-answer-btn {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  transition: 0.2s;
+}
+
+.toggle-answer-btn:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.answer-panel {
+  display: none;
+  margin-top: 12px;
+}
+
+.answer-panel.open {
+  display: block;
+}
+
 .correct-answer {
   background: var(--correct-bg);
   color: var(--correct-text);
   padding: 10px 16px;
   border-radius: 16px;
   font-weight: 600;
-  margin: 12px 0 14px;
+  margin: 4px 0 12px;
   display: inline-block;
   font-size: 1rem;
   border: 1px solid rgba(22, 101, 52, 0.15);
@@ -344,7 +374,7 @@ header {
   background: var(--explain-bg);
   padding: 16px 18px;
   border-radius: 18px;
-  margin-top: 12px;
+  margin-top: 8px;
   border-left: 4px solid var(--accent);
   color: var(--text-secondary);
   font-size: 0.97rem;
